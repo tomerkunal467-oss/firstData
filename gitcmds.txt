@@ -1,0 +1,71 @@
+    1  ssh-keygen -t ed25519 -C "tomerkunal467@gmail.com"
+    2  cd ~.ssh
+    3  ll
+    4  cd /c/Users/
+    5  ll .ssh
+    6  ll
+    7  cd user/.ssh
+    8  ll
+    9  cat id_ed25519.pub
+   10  cd ..
+   11  mkdir kFirst
+   12  git init
+   13  touch Readme.md
+   14  vi Readme.md 
+   15  ssh -T git@github.com 
+   16  ssh -T git@github.com 
+   17  pwd
+   18  ll
+   19  cd kFirst/
+   20  git remote add origin https://github.com/tomerkunal467-oss/firstData.git
+   21  git push origin main
+   22  git push -U origin main
+   23  git push -U origin main
+   24  git push -u origin main
+   25  cd ../
+   26  mkdir firstData
+   27  cd firstData/
+   28  git init
+   29  touch kunal.txt
+   30  echo "Deep data" >> kunal.txt 
+   31  cat kunal.txt 
+   32  git status
+   33  git add kunal.txt 
+   34  git status
+   35  git remote add origin https://github.com/tomerkunal467-oss/firstData.git
+   36  git push -u origin main
+   37  git branch -a
+   38  git branch -M main
+   39  git status
+   40  git push origin main
+   41  git push -f origin main
+   42  cd .git
+   43  cat config
+   44  cd ../
+   45  git push -u origin main
+   46  cd .git
+   47  ll
+   48  vi config 
+   49  cd ..
+   50  git push -u origin main
+   51  cd ..
+   52  git clone git@github.com:tomerkunal467-oss/firstData.git firstData2
+   53  cd firstData2
+   54  cp ../firstData/kunal.txt kunal.txt
+   55  ll
+   56  git add .
+   57  git commit -m "First commit"
+   58  git status
+   59  git commit -m "First commit"
+   60   git config --global user.email "tomerkunal467@gmail.com"
+   61   git config --global user.name "kunal"
+   62  git commit -m "First commit"
+   63  git log
+   64  git push orgin main
+   65  git push -u orgin main
+   66  cd ../firstData
+   67  git status
+   68  git commit -m "First commit"
+   69  git push -u orgin main
+   70  git push -u origin main
+   71  history >> gitcmds.txt
